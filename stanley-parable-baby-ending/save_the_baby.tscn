@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://b8hinxor8147w"]
+
+[ext_resource type="Script" uid="uid://vhlrymvmndjt" path="res://character_body_3d.gd" id="1_1g75p"]
+[ext_resource type="ArrayMesh" uid="uid://bpwug6k5b7nk3" path="res://Assets/Room.obj" id="2_l416k"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_l416k"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_adnyo"]
+
+[node name="SaveTheBaby" type="Node3D"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.688036)
+script = ExtResource("1_1g75p")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D"]
+mesh = SubResource("CapsuleMesh_l416k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D"]
+shape = SubResource("CapsuleShape3D_adnyo")
+
+[node name="Pivot Point" type="Node3D" parent="CharacterBody3D"]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5076651, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Pivot Point"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.3455074)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D"]
+mesh = ExtResource("2_l416k")
