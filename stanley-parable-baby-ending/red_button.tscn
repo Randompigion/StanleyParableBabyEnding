@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cpms2yknt8jjx"]
+
+[ext_resource type="PackedScene" uid="uid://7secrky71hdk" path="res://Assets/RedButton.glb" id="1_2jhg7"]
+
+[node name="RedButton" instance=ExtResource("1_2jhg7")]
+
+[node name="AnimationPlayer" parent="." index="2"]
+unique_name_in_owner = true

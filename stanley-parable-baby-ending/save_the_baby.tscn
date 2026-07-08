@@ -1,16 +1,70 @@
-[gd_scene load_steps=5 format=3 uid="uid://b8hinxor8147w"]
+[gd_scene load_steps=36 format=3 uid="uid://b8hinxor8147w"]
 
 [ext_resource type="Script" uid="uid://vhlrymvmndjt" path="res://character_body_3d.gd" id="1_1g75p"]
+[ext_resource type="Script" uid="uid://dxq0p1ewbjm6t" path="res://save_the_baby.gd" id="1_lj5ro"]
 [ext_resource type="ArrayMesh" uid="uid://bpwug6k5b7nk3" path="res://Assets/Room.obj" id="2_l416k"]
+[ext_resource type="Texture2D" uid="uid://dlb4vul8qf5bb" path="res://Assets/Youwin.png" id="3_dplhh"]
+[ext_resource type="PackedScene" uid="uid://7secrky71hdk" path="res://Assets/RedButton.glb" id="3_xxvxr"]
+[ext_resource type="Script" uid="uid://dvw3ni7cvbwrq" path="res://Assets/red_button.gd" id="4_j3ra6"]
+[ext_resource type="PackedScene" uid="uid://c3j2bvbbhd0li" path="res://Assets/BlueButton.glb" id="4_yawdl"]
+[ext_resource type="AudioStream" uid="uid://i8m3tlqslbto" path="res://Baby Button.ogg" id="5_rvxes"]
+[ext_resource type="ArrayMesh" uid="uid://d16qfq5w73kyn" path="res://Assets/Hide.obj" id="5_yawdl"]
+[ext_resource type="Script" uid="uid://bcj8otwcrcb0k" path="res://Assets/blue_button.gd" id="7_pkewk"]
+[ext_resource type="Script" uid="uid://c1tdvkqripsqr" path="res://baby.gd" id="8_kajgk"]
+[ext_resource type="Script" uid="uid://dt311ymp3hxwv" path="res://hide.gd" id="9_2xc3p"]
+[ext_resource type="ArrayMesh" uid="uid://cg4bomio8weui" path="res://Assets/Baby.obj" id="9_msj4j"]
+[ext_resource type="Texture2D" uid="uid://drmxnau82n1db" path="res://Assets/Baby_Texture.webp" id="10_tx6ax"]
+[ext_resource type="ArrayMesh" uid="uid://bi85dx7qm6n73" path="res://Assets/Puppy.obj" id="11_401nj"]
+[ext_resource type="AudioStream" uid="uid://n8jf8kdesi1c" path="res://LegitAllTheNoise.ogg" id="11_msj4j"]
+[ext_resource type="Script" uid="uid://dvxb1s0t6g53y" path="res://puppy.gd" id="11_q1msi"]
+[ext_resource type="Texture2D" uid="uid://c4vktlrmwwe22" path="res://Assets/Puppy.webp" id="12_q1msi"]
+[ext_resource type="ArrayMesh" uid="uid://coovg4cw3u6x1" path="res://Assets/Sign.obj" id="12_tx6ax"]
+[ext_resource type="AudioStream" uid="uid://bllv7o20owy2t" path="res://YOULOSTTHEBABY.ogg" id="15_dplhh"]
+[ext_resource type="Texture2D" uid="uid://036c0jlboo64" path="res://Assets/Fire.webp" id="21_qbjwd"]
+[ext_resource type="Texture2D" uid="uid://d1rec6miw6peu" path="res://Assets/Backtile.png" id="22_ldtk4"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_l416k"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_adnyo"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_m7bxm"]
+size = Vector3(1.164917, 1, 1.2204285)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yawdl"]
+size = Vector3(12.049316, 0.2841797, 8.972412)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j3ra6"]
+size = Vector3(12.854492, 0.73583984, 0.47705078)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rvxes"]
+size = Vector3(12.55249, 9.6397705, 0.46862793)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rvxes"]
+radius = 0.3665541
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eun6t"]
+size = Vector3(0.78219604, 2.6367188, 0.5469856)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6e35p"]
+size = Vector3(1.4616699, 3.463501, 2.628418)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_dplhh"]
+points = PackedVector3Array(1.332406, 0.43076944, 0.54976857, 1.4079059, 0.43076944, 0.387858, 1.8109624, -0.470483, 0.7363177, 1.3726585, 0.63431495, 0.64095116, 1.355088, 0.6847016, 0.6327826, 1.3471013, 0.72538227, 0.62906355, 1.332406, 0.98773605, 0.54976857, 2.420286, 0.43076944, 0.85990894, 1.9796393, -0.470483, 0.6749537, 1.8646324, -0.470483, 0.6213599, 1.4079059, 0.98773605, 0.387858, 1.9259694, -0.470483, 0.78997797, 2.254804, 0.61747175, 1.0523022, 1.415786, 0.63374394, 0.6610738, 1.4484777, 0.63388664, 0.6763483, 1.4540151, 0.63460034, 0.6789384, 1.4142952, 0.639739, 0.6604097, 1.3999194, 0.6464477, 0.65370214, 1.424944, 0.65686756, 0.6653905, 1.3471013, 0.84956497, 0.62906355, 2.3446796, 0.98773605, 1.021886, 2.3446796, 0.43076944, 1.021886, 2.420286, 0.98773605, 0.85990894, 2.2656655, 0.6273207, 1.0573496, 2.2640681, 0.6246087, 1.056619, 2.2623644, 0.6220394, 1.0558221, 2.2605543, 0.61961275, 1.0549587, 2.2585309, 0.61747175, 1.054029, 2.257892, 0.6223249, 1.0537634, 1.4654094, 0.63431495, 0.6842513, 1.6166221, 0.6401672, 0.75478005, 1.4988465, 0.6464477, 0.69985795, 1.4621083, 0.75892586, 0.6827238, 1.551984, 0.8084561, 0.7246293, 1.6140664, 0.8034603, 0.7535846, 1.7246008, 0.8411433, 0.80511975, 1.5708324, 0.84956497, 0.7333956, 1.9101026, 0.84956497, 0.89158714, 2.271416, 0.8084561, 1.0600724, 2.2728002, 0.80817074, 1.0606701, 2.275356, 0.8071715, 1.061932, 2.2767403, 0.8064578, 1.0625296, 2.2780182, 0.8056014, 1.0631273, 2.2794025, 0.8046022, 1.0637914, 2.2806804, 0.8034603, 1.0643891, 2.2847269, 0.7993209, 1.066315, 2.271842, 0.648446, 1.0602716, 2.2715225, 0.6453058, 1.0601388, 2.27099, 0.6421655, 1.0598732, 2.270351, 0.6390253, 1.0595411, 2.2693927, 0.63602775, 1.0591426, 2.2683277, 0.63303024, 1.0586114, 2.2670498, 0.63017553, 1.0580137, 1.8309822, 0.63388664, 0.85472894, 2.26311, 0.63588506, 1.0562205, 2.2434096, 0.63502854, 1.0470558, 2.2434096, 0.6605788, 1.0470558, 1.9394933, 0.8067433, 0.90533423, 2.2509704, 0.79175574, 1.0505756)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q1msi"]
+size = Vector3(1.8051453, 1, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qbjwd"]
+size = Vector3(4.715088, 1, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ldtk4"]
+size = Vector3(0.453125, 3.8271484, 2.53125)
+
 [node name="SaveTheBaby" type="Node3D"]
+script = ExtResource("1_lj5ro")
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.688036)
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 1.1908141, 3.9393215)
 script = ExtResource("1_1g75p")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D"]
@@ -24,9 +78,188 @@ unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5076651, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Pivot Point"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.3455074)
+transform = Transform3D(1.3333334, 0, 0, 0, 1.3333334, 0, 0, 0, 1.3333334, 0, 0, -0.020215988)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="WinScreen" type="Sprite3D" parent="CharacterBody3D/Pivot Point/Camera3D"]
+unique_name_in_owner = true
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, -0.14519048, -3.0524812)
+visible = false
+texture = ExtResource("3_dplhh")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="Hand" type="Area3D" parent="CharacterBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D/Hand"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.023473382, 0.47560668, -1.3632272)
+shape = SubResource("BoxShape3D_m7bxm")
+
+[node name="Ground" type="StaticBody3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground"]
 mesh = ExtResource("2_l416k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.118896484, -0.35791016, 0.82298255)
+shape = SubResource("BoxShape3D_yawdl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39872634, -2.975107)
+shape = SubResource("BoxShape3D_j3ra6")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4622555, 4.983125)
+shape = SubResource("BoxShape3D_rvxes")
+
+[node name="RedButton" parent="." instance=ExtResource("3_xxvxr")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 1.8336983, -0.746552, 0.6578758)
+script = ExtResource("4_j3ra6")
+
+[node name="Area3D" type="Area3D" parent="RedButton"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RedButton/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.056019783, 1.7155404, 0.65032244)
+shape = SubResource("SphereShape3D_rvxes")
+debug_color = Color(0.9254902, 0.18431373, 0.5058824, 1)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RedButton"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RedButton/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10165095, 1.1240225, 0.23169255)
+shape = SubResource("BoxShape3D_eun6t")
+
+[node name="ButtonNoise" type="AudioStreamPlayer3D" parent="RedButton"]
+unique_name_in_owner = true
+stream = ExtResource("5_rvxes")
+
+[node name="BlueButton" parent="." instance=ExtResource("4_yawdl")]
+transform = Transform3D(0.8067025, 0, 0.5909577, 0, 1, 0, -0.5909577, 0, 0.8067025, -4.1461554, -0.37594628, -1.7460012)
+script = ExtResource("7_pkewk")
+
+[node name="Area3D" type="Area3D" parent="BlueButton"]
+transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, -0.9300642, 0, -0.68132734)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BlueButton/Area3D"]
+transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0.08370066, 1.381223, 1.3858283)
+shape = SubResource("SphereShape3D_rvxes")
+debug_color = Color(0.9254902, 0.18431373, 0.5058824, 1)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="BlueButton"]
+transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, -0.9300642, 0, -0.68132734)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BlueButton/StaticBody3D"]
+transform = Transform3D(1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1, 0.005202055, 1.1240225, 1.0460199)
+shape = SubResource("BoxShape3D_eun6t")
+
+[node name="ButtonNoise" type="AudioStreamPlayer3D" parent="BlueButton"]
+transform = Transform3D(1.0000001, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, 1.0000001, -0.9300642, 0, -0.68132734)
+stream = ExtResource("5_rvxes")
+pitch_scale = 1.5
+
+[node name="Hide" type="MeshInstance3D" parent="."]
+transform = Transform3D(2.5459175, 0, 0, 0, 1, 0, 0, 0, 1, 0.32644176, 0, 0)
+mesh = ExtResource("5_yawdl")
+script = ExtResource("9_2xc3p")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.60021085, 0.7998419, 0, -0.7998419, 0.60021085, 0, 16.364326, 6.830247)
+light_energy = 2.0
+light_indirect_energy = 11.062
+light_volumetric_fog_energy = 0.0
+shadow_enabled = true
+
+[node name="Baby" type="CharacterBody3D" parent="."]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 2, 0.5, 0)
+script = ExtResource("8_kajgk")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Baby"]
+mesh = ExtResource("9_msj4j")
+
+[node name="Sprite3D" type="Sprite3D" parent="Baby/MeshInstance3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.294265, 2.6258535, -4.713852)
+texture = ExtResource("10_tx6ax")
+
+[node name="BabyArea" type="CollisionShape3D" parent="Baby"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0219035, 3.2501369, -6.0302505)
+shape = SubResource("BoxShape3D_6e35p")
+debug_color = Color(0.5304065, 0.56946224, 0.12706503, 0.41960785)
+
+[node name="Narrator" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("11_msj4j")
+volume_db = 3.0
+autoplay = true
+
+[node name="Babydied" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("15_dplhh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.9639702, 0, 0.2660104, 0, 1, 0, -0.2660104, 0, 0.9639702, -1.4576212, 0, -1.073708)
+mesh = ExtResource("12_tx6ax")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D"]
+shape = SubResource("ConvexPolygonShape3D_dplhh")
+
+[node name="Puppy" type="CharacterBody3D" parent="."]
+script = ExtResource("11_q1msi")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Puppy"]
+mesh = ExtResource("11_401nj")
+
+[node name="Sprite3D" type="Sprite3D" parent="Puppy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55043817, 11.823448, -9.684453)
+pixel_size = 0.003
+texture = ExtResource("12_q1msi")
+
+[node name="PuppyCollision" type="CollisionShape3D" parent="Puppy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4639938, 11.122113, -9.741198)
+shape = SubResource("BoxShape3D_q1msi")
+debug_color = Color(0.5019608, 0.5803922, 0.14117648, 0.80784315)
+
+[node name="Timer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 300.0
+one_shot = true
+autostart = true
+
+[node name="KillBox" type="Area3D" parent="."]
+
+[node name="PuppyKill" type="CollisionShape3D" parent="KillBox"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5032616, -9.254301)
+shape = SubResource("BoxShape3D_qbjwd")
+debug_color = Color(0, 1, 0.7411765, 0.94509804)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="KillBox"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.191185, 1.4135742, -5.1520376)
+shape = SubResource("BoxShape3D_ldtk4")
+debug_color = Color(0, 1, 0.7137255, 0.41960785)
+
+[node name="WinTimer" type="Timer" parent="."]
+wait_time = 530.0
+autostart = true
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.175562, 1.5854902, -3.5099034)
+pixel_size = 0.005
+texture = ExtResource("21_qbjwd")
+
+[node name="Sprite3D2" type="Sprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9542341, 5.4398317)
+modulate = Color(0.3515629, 0.3515629, 0.35156286, 1)
+pixel_size = 0.465
+texture = ExtResource("22_ldtk4")
+
+[connection signal="youdied" from="." to="RedButton" method="_on_save_the_baby_youdied"]
+[connection signal="youdied" from="." to="BlueButton" method="_on_save_the_baby_youdied"]
+[connection signal="youdied" from="." to="Baby" method="_on_save_the_baby_youdied"]
+[connection signal="youdied" from="." to="Puppy" method="_on_save_the_baby_youdied"]
+[connection signal="movebaby" from="RedButton" to="Baby" method="_on_red_button_movebaby"]
+[connection signal="body_entered" from="RedButton/Area3D" to="RedButton" method="_on_area_3d_body_entered"]
+[connection signal="movepuppy" from="BlueButton" to="Puppy" method="_on_blue_button_movepuppy"]
+[connection signal="body_entered" from="BlueButton/Area3D" to="BlueButton" method="_on_area_3d_body_entered"]
+[connection signal="timeout" from="Timer" to="BlueButton" method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer" to="Hide" method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer" to="Puppy" method="_on_timer_timeout"]
+[connection signal="body_entered" from="KillBox" to="." method="_on_kill_box_body_entered"]
+[connection signal="timeout" from="WinTimer" to="." method="_on_win_timer_timeout"]

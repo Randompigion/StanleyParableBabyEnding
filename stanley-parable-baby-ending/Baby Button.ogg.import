@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://i8m3tlqslbto"
+path="res://.godot/imported/Baby Button.ogg-96ffb59e995ace365161fdc7c97d034e.oggvorbisstr"
+
+[deps]
+
+source_file="res://Baby Button.ogg"
+dest_files=["res://.godot/imported/Baby Button.ogg-96ffb59e995ace365161fdc7c97d034e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
